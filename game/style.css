@@ -1,0 +1,36 @@
+/* Sunpetal Acres — page chrome around the canvas. The game itself is
+   drawn on the canvas; this only centres it and keeps the page calm. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #2e4a2f;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+  cursor: pointer;
+  background: #bfe8ff;
+}
+
+.hint {
+  color: #dcead3;
+  font-size: 13px;
+  margin: 10px 0 0;
+  text-align: center;
+}
